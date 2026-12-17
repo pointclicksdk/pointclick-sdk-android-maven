@@ -35,11 +35,11 @@
         {
           "name": "pointclick-sdk-offerwall-test-1.1.18.aar",
           "url": "pointclick-sdk-offerwall-test-1.1.18.aar",
-          "size": 2729019,
-          "sha512": "010367bd24779d3a75f25f2e4b4b1342981add2eaecd13efa9a16f4fd4b1a7b88f5d0da9d721a4a65bfafe1c937230e8d3a5c6c5c34aba7f64ffd128a5375868",
-          "sha256": "bb7288f1870b8c39af862285de632093c3224307c947fe846d783296109b979b",
-          "sha1": "13eb55954916086f1fb2d9a3332c5e881d246645",
-          "md5": "1d8cbc1a2bf5b1855978d5f412ff9493"
+          "size": 2728983,
+          "sha512": "7d13213ef447fadbddec9c384b83fa8234ac21d39fc18aaff197ab359e173a32ab1fc010449f09a0c71ac753568cf58d92285006bfad9194d054de24ac6dd50d",
+          "sha256": "fb2c6e1e6a98f0b9424fa9a75afca7fa62aac8e7830ca602f9771d3c0410f332",
+          "sha1": "22353e3a9b4c49b2387f7a7471ccaf59c07044f5",
+          "md5": "f81023bd586b8f9bc34c3b444877b52a"
         }
       ]
     },
@@ -239,11 +239,11 @@
         {
           "name": "pointclick-sdk-offerwall-test-1.1.18.aar",
           "url": "pointclick-sdk-offerwall-test-1.1.18.aar",
-          "size": 2729019,
-          "sha512": "010367bd24779d3a75f25f2e4b4b1342981add2eaecd13efa9a16f4fd4b1a7b88f5d0da9d721a4a65bfafe1c937230e8d3a5c6c5c34aba7f64ffd128a5375868",
-          "sha256": "bb7288f1870b8c39af862285de632093c3224307c947fe846d783296109b979b",
-          "sha1": "13eb55954916086f1fb2d9a3332c5e881d246645",
-          "md5": "1d8cbc1a2bf5b1855978d5f412ff9493"
+          "size": 2728983,
+          "sha512": "7d13213ef447fadbddec9c384b83fa8234ac21d39fc18aaff197ab359e173a32ab1fc010449f09a0c71ac753568cf58d92285006bfad9194d054de24ac6dd50d",
+          "sha256": "fb2c6e1e6a98f0b9424fa9a75afca7fa62aac8e7830ca602f9771d3c0410f332",
+          "sha1": "22353e3a9b4c49b2387f7a7471ccaf59c07044f5",
+          "md5": "f81023bd586b8f9bc34c3b444877b52a"
         }
       ]
     }
