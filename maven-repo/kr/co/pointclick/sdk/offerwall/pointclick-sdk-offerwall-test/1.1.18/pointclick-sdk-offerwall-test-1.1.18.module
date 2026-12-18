@@ -35,11 +35,11 @@
         {
           "name": "pointclick-sdk-offerwall-test-1.1.18.aar",
           "url": "pointclick-sdk-offerwall-test-1.1.18.aar",
-          "size": 2728983,
-          "sha512": "7d13213ef447fadbddec9c384b83fa8234ac21d39fc18aaff197ab359e173a32ab1fc010449f09a0c71ac753568cf58d92285006bfad9194d054de24ac6dd50d",
-          "sha256": "fb2c6e1e6a98f0b9424fa9a75afca7fa62aac8e7830ca602f9771d3c0410f332",
-          "sha1": "22353e3a9b4c49b2387f7a7471ccaf59c07044f5",
-          "md5": "f81023bd586b8f9bc34c3b444877b52a"
+          "size": 2729611,
+          "sha512": "fa97873a72b2b59d6054654d3af61944db13bd57e12609db40e6a9989b799de266ccbb0ee0f6a3a2d5464e71b1b7685c9c04ce41ede479fc9eea7b6a95d9526e",
+          "sha256": "a1745bf1161fe459a2dad914219081374cafd41dd8b8ae2a97ea033da093924c",
+          "sha1": "6bf82f4834f4108c9e42a2a16265a39836195240",
+          "md5": "64abc2dcf36ee56cf06f66b33678d40f"
         }
       ]
     },
@@ -99,20 +99,6 @@
           "module": "rxjava",
           "version": {
             "requires": "2.2.21"
-          }
-        },
-        {
-          "group": "com.jakewharton.rxbinding2",
-          "module": "rxbinding",
-          "version": {
-            "requires": "2.0.0"
-          }
-        },
-        {
-          "group": "com.jakewharton.rxbinding2",
-          "module": "rxbinding-recyclerview-v7",
-          "version": {
-            "requires": "2.0.0"
           }
         },
         {
@@ -239,11 +225,11 @@
         {
           "name": "pointclick-sdk-offerwall-test-1.1.18.aar",
           "url": "pointclick-sdk-offerwall-test-1.1.18.aar",
-          "size": 2728983,
-          "sha512": "7d13213ef447fadbddec9c384b83fa8234ac21d39fc18aaff197ab359e173a32ab1fc010449f09a0c71ac753568cf58d92285006bfad9194d054de24ac6dd50d",
-          "sha256": "fb2c6e1e6a98f0b9424fa9a75afca7fa62aac8e7830ca602f9771d3c0410f332",
-          "sha1": "22353e3a9b4c49b2387f7a7471ccaf59c07044f5",
-          "md5": "f81023bd586b8f9bc34c3b444877b52a"
+          "size": 2729611,
+          "sha512": "fa97873a72b2b59d6054654d3af61944db13bd57e12609db40e6a9989b799de266ccbb0ee0f6a3a2d5464e71b1b7685c9c04ce41ede479fc9eea7b6a95d9526e",
+          "sha256": "a1745bf1161fe459a2dad914219081374cafd41dd8b8ae2a97ea033da093924c",
+          "sha1": "6bf82f4834f4108c9e42a2a16265a39836195240",
+          "md5": "64abc2dcf36ee56cf06f66b33678d40f"
         }
       ]
     }
